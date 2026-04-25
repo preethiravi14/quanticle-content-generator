@@ -1,0 +1,246 @@
+<html class="dark"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .glass-panel {
+            backdrop-filter: blur(24px);
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.05);
+        }
+        .glass-card {
+            backdrop-filter: blur(16px);
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+        }
+        .specular-highlight:hover {
+            border-color: rgba(255, 255, 255, 0.3);
+            background: rgba(255, 255, 255, 0.08);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-surface-variant": "#c2c7c7",
+                        "secondary": "#a2d1b2",
+                        "surface-container-low": "#1a1c18",
+                        "tertiary": "#b0ceb3",
+                        "secondary-fixed-dim": "#a2d1b2",
+                        "primary-container": "#222f30",
+                        "error-container": "#93000a",
+                        "surface-tint": "#bbc9ca",
+                        "on-primary-fixed-variant": "#3c494a",
+                        "tertiary-container": "#18321f",
+                        "on-secondary-container": "#91c0a1",
+                        "on-secondary-fixed": "#002111",
+                        "on-primary-container": "#899798",
+                        "primary-fixed": "#d7e5e6",
+                        "tertiary-fixed-dim": "#b0ceb3",
+                        "on-surface": "#e2e3dc",
+                        "on-secondary": "#093822",
+                        "on-secondary-fixed-variant": "#244f37",
+                        "on-error-container": "#ffdad6",
+                        "surface-bright": "#373a35",
+                        "on-tertiary-container": "#7e9b82",
+                        "surface": "#121410",
+                        "background": "#121410",
+                        "inverse-on-surface": "#2f312d",
+                        "surface-container-lowest": "#0c0f0b",
+                        "inverse-primary": "#536162",
+                        "surface-dim": "#121410",
+                        "on-error": "#690005",
+                        "inverse-surface": "#e2e3dc",
+                        "primary-fixed-dim": "#bbc9ca",
+                        "on-primary": "#263334",
+                        "surface-container-high": "#282b26",
+                        "on-background": "#e2e3dc",
+                        "outline-variant": "#424848",
+                        "primary": "#bbc9ca",
+                        "secondary-container": "#244f37",
+                        "surface-container": "#1e201c",
+                        "surface-container-highest": "#333531",
+                        "error": "#ffb4ab",
+                        "outline": "#8c9292",
+                        "on-tertiary": "#1c3623",
+                        "on-tertiary-fixed": "#06200f",
+                        "on-primary-fixed": "#111e1f",
+                        "tertiary-fixed": "#cbeace",
+                        "surface-variant": "#333531",
+                        "on-tertiary-fixed-variant": "#324d38",
+                        "secondary-fixed": "#beeecd"
+                    },
+                    "fontFamily": {
+                        "label-md": ["manrope"],
+                        "body-md": ["manrope"],
+                        "body-lg": ["manrope"],
+                        "headline-md": ["Space Grotesk"],
+                        "headline-lg": ["Space Grotesk"],
+                        "headline-xl": ["Space Grotesk"],
+                        "body-sm": ["manrope"]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md overflow-x-hidden">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 flex items-center justify-between px-6 py-4 dark:bg-[#222F30]/60 backdrop-blur-2xl border-b border-white/20 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-50" data-icon="blur_on">blur_on</span>
+<h1 class="text-xl font-bold tracking-tighter text-slate-50 font-['Space_Grotesk']">Studio Lite</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8">
+<a class="text-[#C9E8CC] font-label-md transition-all duration-300" href="#">Setup</a>
+<a class="text-slate-400 font-label-md hover:bg-white/10 px-3 py-1 rounded transition-all duration-300" href="#">Brief</a>
+<a class="text-slate-400 font-label-md hover:bg-white/10 px-3 py-1 rounded transition-all duration-300" href="#">Preview</a>
+<a class="text-slate-400 font-label-md hover:bg-white/10 px-3 py-1 rounded transition-all duration-300" href="#">Assets</a>
+</nav>
+<div class="h-10 w-10 rounded-full border border-white/20 overflow-hidden active:scale-95 duration-200 cursor-pointer">
+<img class="w-full h-full object-cover" data-alt="Professional user profile avatar, studio lighting, confident expression, neutral background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAD72DDIRGBQzrMZuooCmSwEsQmIyp9FPYknWIQwrzEVEyWBY-lHmWItfGMEA6MOxYpT0-h4QeD5eiaAOKVGDZn1bNT2RD5271iD_OI2V-PGOMkHWZ8Pjp5zr5CegluMPjSwU_BaWwfry6BeRzQdGTJmDa0hbiAxh27gA6LE8ztZ_eUzn-zlKb1YqLdoHwuJKLhW5JhOBMsywCd1_LFWOo0-vGjxF14odq3u4cfEB2SQAKmOKsMMJpZ1xz4Vm5COT7ll7fBMWTpkSjG"/>
+</div>
+</div>
+</header>
+<main class="min-h-screen pt-32 pb-40 px-6 max-w-7xl mx-auto relative">
+<!-- Background Ambient Glow -->
+<div class="absolute top-1/4 -left-20 w-96 h-96 bg-secondary/10 blur-[120px] rounded-full -z-10"></div>
+<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-tertiary/10 blur-[120px] rounded-full -z-10"></div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Left Section: Link Integration -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<div class="space-y-4">
+<span class="font-label-md text-tertiary uppercase tracking-widest bg-tertiary/10 px-3 py-1 rounded-full border border-tertiary/20">Phase 01: Connect</span>
+<h2 class="font-headline-xl text-on-surface leading-tight">Sync your Figma ecosystem.</h2>
+<p class="font-body-lg text-on-surface-variant max-w-md">Connect your design files to extract variables, logos, and styles automatically into our content engine.</p>
+</div>
+<div class="glass-panel p-8 rounded-xl space-y-6">
+<div class="space-y-2">
+<label class="font-label-md text-on-surface-variant ml-1">FIGMA FILE URL</label>
+<div class="relative group">
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-4 py-4 text-on-surface focus:outline-none focus:border-tertiary transition-all" placeholder="https://www.figma.com/file/..." type="text"/>
+<div class="absolute right-3 top-3">
+<span class="material-symbols-outlined text-outline" data-icon="link">link</span>
+</div>
+</div>
+</div>
+<button class="w-full bg-gradient-to-r from-secondary to-tertiary text-on-secondary py-4 rounded-lg font-bold font-headline-md tracking-tight flex items-center justify-center gap-2 hover:brightness-110 active:scale-95 transition-all shadow-[0_0_24px_rgba(162,209,178,0.2)]">
+<span>Connect</span>
+<span class="material-symbols-outlined" data-icon="bolt" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</button>
+</div>
+<div class="glass-card p-6 rounded-xl border-white/10 flex items-start gap-4">
+<div class="w-12 h-12 rounded-lg bg-white/5 flex items-center justify-center border border-white/10">
+<span class="material-symbols-outlined text-tertiary" data-icon="verified_user">verified_user</span>
+</div>
+<div>
+<h4 class="font-headline-md text-sm text-on-surface">Secure Protocol</h4>
+<p class="font-body-sm text-on-surface-variant">We only read variables and exports. Your raw canvas remains private and untouched.</p>
+</div>
+</div>
+</div>
+<!-- Right Section: Asset Preview (Bento Grid Style) -->
+<div class="lg:col-span-7 grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Logo Card -->
+<div class="glass-card p-8 rounded-2xl flex flex-col items-center justify-center text-center gap-6 specular-highlight transition-all">
+<div class="w-full flex justify-between items-center mb-4">
+<span class="font-label-md text-on-surface-variant">BRAND LOGO</span>
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="more_vert">more_vert</span>
+</div>
+<div class="py-8 px-12 bg-white/5 rounded-xl border border-white/10 relative group">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 bg-gradient-to-br from-white to-slate-400 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-background font-bold" data-icon="all_inclusive">all_inclusive</span>
+</div>
+<span class="font-headline-md text-2xl tracking-tighter text-slate-50">Quanticle</span>
+</div>
+<div class="absolute inset-0 bg-tertiary/20 blur-xl opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<p class="font-body-sm text-on-surface-variant">Extracted from Main Header Component</p>
+</div>
+<!-- Color Palette Card -->
+<div class="glass-card p-8 rounded-2xl space-y-6 specular-highlight transition-all">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-on-surface-variant">COLOR SYSTEM</span>
+<span class="material-symbols-outlined text-on-surface-variant text-sm" data-icon="palette">palette</span>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-2">
+<div class="h-16 rounded-lg bg-secondary border border-white/20 shadow-lg"></div>
+<p class="font-label-md text-[10px] text-center">#A2D1B2</p>
+</div>
+<div class="space-y-2">
+<div class="h-16 rounded-lg bg-tertiary border border-white/20 shadow-lg"></div>
+<p class="font-label-md text-[10px] text-center">#B0CEB3</p>
+</div>
+<div class="space-y-2">
+<div class="h-16 rounded-lg bg-primary-container border border-white/20 shadow-lg"></div>
+<p class="font-label-md text-[10px] text-center">#222F30</p>
+</div>
+<div class="space-y-2">
+<div class="h-16 rounded-lg bg-surface-container-highest border border-white/20 shadow-lg"></div>
+<p class="font-label-md text-[10px] text-center">#333531</p>
+</div>
+</div>
+</div>
+<!-- Typography Card -->
+<div class="glass-card p-8 rounded-2xl md:col-span-2 space-y-6 specular-highlight transition-all">
+<div class="flex justify-between items-center">
+<span class="font-label-md text-on-surface-variant">TYPOGRAPHY PAIRING</span>
+<div class="flex gap-2">
+<span class="px-2 py-0.5 rounded bg-white/10 text-[10px] border border-white/10">Space Grotesk</span>
+<span class="px-2 py-0.5 rounded bg-white/10 text-[10px] border border-white/10">Manrope</span>
+</div>
+</div>
+<div class="space-y-4">
+<div class="border-b border-white/5 pb-4">
+<h3 class="font-headline-lg text-slate-50">Visual Hierarchy 01</h3>
+<p class="font-label-md text-on-surface-variant mt-1">H1 / SPACE GROTESK / BOLD</p>
+</div>
+<div class="">
+<p class="font-body-lg text-on-surface-variant leading-relaxed">
+                                Experience design that flows like light. Our algorithms adapt to your brand's unique visual signature, maintaining absolute consistency across all digital touchpoints.
+                            </p>
+<p class="font-label-md text-on-surface-variant mt-3 uppercase tracking-tighter">Body / Manrope / Medium</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Bar (Mobile Focused) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 dark:bg-[#222F30]/80 backdrop-blur-3xl border-t border-white/10 shadow-[0_-8px_32px_rgba(0,0,0,0.3)]">
+<a class="flex flex-col items-center justify-center text-[#C9E8CC] drop-shadow-[0_0_12px_rgba(201,232,204,0.4)]" href="#">
+<span class="material-symbols-outlined" data-icon="branding_watermark" style="font-variation-settings: 'FILL' 1;">branding_watermark</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-medium uppercase tracking-widest mt-1">Setup</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-medium uppercase tracking-widest mt-1">Brief</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-medium uppercase tracking-widest mt-1">Preview</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined" data-icon="download_for_offline">download_for_offline</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-medium uppercase tracking-widest mt-1">Assets</span>
+</a>
+</nav>
+<!-- FAB (Suppressed for this specific screen context as per guidelines but layout kept for reference) -->
+</body></html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: {{ width }}px; height: {{ height }}px;
+      font-family: {{ font|e }};
+      background: #f8fafc;
+      color: #0f172a;
+      display: flex; flex-direction: column;
+      padding: 48px 52px 40px 52px;
+    }
+    .bar {
+      width: 72px; height: 6px; border-radius: 999px; background: {{ primary|e }};
+    }
+    h2 { font-size: 32px; line-height: 1.2; font-weight: 800; margin-top: 20px; color: #0f172a; }
+    p.lead { font-size: 18px; line-height: 1.45; color: #475569; margin-top: 12px; max-width: 95%; }
+    ul { margin-top: 28px; list-style: none; }
+    li {
+      position: relative; padding-left: 28px; margin-bottom: 16px; font-size: 18px; line-height: 1.4;
+      color: #0f172a; font-weight: 500;
+    }
+    li::before {
+      content: ""; position: absolute; left: 0; top: 8px; width: 10px; height: 10px; border-radius: 3px;
+      background: {{ secondary|e }};
+    }
+    .footer {
+      margin-top: auto; display: flex; align-items: center; justify-content: space-between;
+      padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 15px; color: #64748b;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; }
+    .brand img { max-height: 32px; max-width: 140px; }
+  </style>
+</head>
+<body>
+  <div class="bar"></div>
+  <h2>{{ title|e }}</h2>
+  <p class="lead">{{ subtitle|e }}</p>
+  <ul>
+    {% for b in bullets[:6] %}
+    <li>{{ b|e }}</li>
+    {% endfor %}
+  </ul>
+  <div class="footer">
+    <div class="brand">
+      {% if logo %}
+      <img src="{{ logo }}" alt="" />
+      {% endif %}
+      <span>{{ brand_name|e }}</span>
+    </div>
+    <span style="color:{{ primary|e }}; font-weight:700;">Info</span>
+  </div>
+</body>
+</html>

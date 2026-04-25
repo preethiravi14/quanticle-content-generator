@@ -1,0 +1,13 @@
+services:
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    ports:
+      - "8000:8000"
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      FIGMA_TOKEN: ${FIGMA_TOKEN:-}
+      PROJECT_DATA_DIR: /data
+    volumes:
+      - ./project-data:/data

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: {{ width }}px; height: {{ height }}px;
+      font-family: {{ font|e }};
+      background: #ffffff; color: #0f172a;
+      display: flex; flex-direction: column; padding: 48px 52px 40px 52px;
+    }
+    .top {
+      display: flex; justify-content: space-between; align-items: center;
+      color: #64748b; font-size: 14px; font-weight: 600; letter-spacing: 0.04em;
+    }
+    .badge {
+      background: #f1f5f9; color: #0f172a; padding: 6px 12px; border-radius: 999px; font-size: 13px;
+    }
+    h2 { font-size: 36px; line-height: 1.15; font-weight: 800; margin-top: 28px; }
+    p.body { font-size: 20px; line-height: 1.45; color: #334155; margin-top: 18px; flex: 1; }
+    .brandfooter {
+      display: flex; align-items: center; justify-content: space-between;
+      border-top: 1px solid #e2e8f0; padding-top: 20px; margin-top: 16px; font-size: 15px; color: #64748b;
+    }
+    .brandfooter img { max-height: 32px; max-width: 140px; }
+    .accent { width: 100%; height: 6px; border-radius: 999px; background: linear-gradient(90deg, {{ primary|e }}, {{ secondary|e }}); }
+  </style>
+</head>
+<body>
+  <div class="accent" style="margin-bottom: 20px;"></div>
+  <div class="top">
+    <span>Slide {{ slide_index }} / {{ total }}</span>
+    <div class="badge">Carousel</div>
+  </div>
+  <h2 style="color:{{ primary|e }};">{{ title|e }}</h2>
+  <p class="body">{{ body|e }}</p>
+  <div class="brandfooter">
+    <div style="display:flex;align-items:center;gap:10px;">
+      {% if logo %}
+      <img src="{{ logo }}" alt="" />
+      {% endif %}
+      <span style="color:#0f172a;font-weight:600;">{{ brand_name|e }}</span>
+    </div>
+    <span style="color:{{ secondary|e }}; font-weight: 700;">·</span>
+  </div>
+</body>
+</html>

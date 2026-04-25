@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-surface-variant": "#c2c7c7",
+                    "secondary": "#a2d1b2",
+                    "surface-container-low": "#1a1c18",
+                    "tertiary": "#b0ceb3",
+                    "secondary-fixed-dim": "#a2d1b2",
+                    "primary-container": "#222f30",
+                    "error-container": "#93000a",
+                    "surface-tint": "#bbc9ca",
+                    "on-primary-fixed-variant": "#3c494a",
+                    "tertiary-container": "#18321f",
+                    "on-secondary-container": "#91c0a1",
+                    "on-secondary-fixed": "#002111",
+                    "on-primary-container": "#899798",
+                    "primary-fixed": "#d7e5e6",
+                    "tertiary-fixed-dim": "#b0ceb3",
+                    "on-surface": "#e2e3dc",
+                    "on-secondary": "#093822",
+                    "on-secondary-fixed-variant": "#244f37",
+                    "on-error-container": "#ffdad6",
+                    "surface-bright": "#373a35",
+                    "on-tertiary-container": "#7e9b82",
+                    "surface": "#121410",
+                    "background": "#121410",
+                    "inverse-on-surface": "#2f312d",
+                    "surface-container-lowest": "#0c0f0b",
+                    "inverse-primary": "#536162",
+                    "surface-dim": "#121410",
+                    "on-error": "#690005",
+                    "inverse-surface": "#e2e3dc",
+                    "primary-fixed-dim": "#bbc9ca",
+                    "on-primary": "#263334",
+                    "surface-container-high": "#282b26",
+                    "on-background": "#e2e3dc",
+                    "outline-variant": "#424848",
+                    "primary": "#bbc9ca",
+                    "secondary-container": "#244f37",
+                    "surface-container": "#1e201c",
+                    "surface-container-highest": "#333531",
+                    "error": "#ffb4ab",
+                    "outline": "#8c9292",
+                    "on-tertiary": "#1c3623",
+                    "on-tertiary-fixed": "#06200f",
+                    "on-primary-fixed": "#111e1f",
+                    "tertiary-fixed": "#cbeace",
+                    "surface-variant": "#333531",
+                    "on-tertiary-fixed-variant": "#324d38",
+                    "secondary-fixed": "#beeecd"
+            },
+            "fontFamily": {
+                    "label-md": ["Manrope"],
+                    "body-md": ["Manrope"],
+                    "body-lg": ["Manrope"],
+                    "headline-md": ["Space Grotesk"],
+                    "headline-lg": ["Space Grotesk"],
+                    "headline-xl": ["Space Grotesk"],
+                    "body-sm": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .glass-panel {
+            background: rgba(34, 47, 48, 0.4);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: inset 0 1px 1px 0 rgba(255, 255, 255, 0.05);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #121410;
+            background-image: radial-gradient(circle at 0% 0%, rgba(162, 209, 178, 0.08) 0%, transparent 50%),
+                              radial-gradient(circle at 100% 100%, rgba(187, 201, 202, 0.05) 0%, transparent 50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="min-h-screen text-on-background font-body-md selection:bg-tertiary selection:text-on-tertiary">
+<!-- TopAppBar -->
+<header class="dark:bg-[#222F30]/60 backdrop-blur-2xl flex items-center justify-between px-6 py-4 w-full z-50 fixed top-0 border-b border-white/20 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-slate-50" data-icon="blur_on">blur_on</span>
+<h1 class="text-xl font-bold tracking-tighter text-slate-50 font-['Space_Grotesk']">Studio Lite</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex items-center gap-8 font-['Space_Grotesk'] tracking-tight">
+<a class="text-slate-400 hover:bg-white/10 transition-all duration-300 px-3 py-1 rounded-full text-sm" href="#">Dashboard</a>
+<a class="text-[#C9E8CC] px-3 py-1 rounded-full text-sm" href="#">Brief</a>
+<a class="text-slate-400 hover:bg-white/10 transition-all duration-300 px-3 py-1 rounded-full text-sm" href="#">Library</a>
+</nav>
+<div class="w-10 h-10 rounded-full border border-white/20 overflow-hidden active:scale-95 duration-200">
+<img alt="User Profile" data-alt="close-up portrait of a creative professional man with glasses in a modern studio environment with soft blue lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBI7c1HlIcC3vLgTC_hgw5RlH6BUR9S0B13n9WVmGoiAJO850IkpNc509qg6LQjbZwxMxnhuHS8kI09DtGkqDpX5iRjjp84QztEoAHkSFrKtncpUGpdCK_MfRwrWke9x3LbuvQ3h9kgM_Z2gbMzJ9GEPenL6BAiPBJ0mniZ2CJqePf-zvIwo8YEmganC1_TvhLLS3OzUIkzj_CgwfY-u6YK7H5u00IzfnBwph1fVnxMamz1aBFh2quar5zchwf1L6mcbgnt9-Fq6yuD"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto">
+<!-- Hero Section / Context -->
+<section class="mb-12">
+<div class="flex flex-col gap-2">
+<span class="text-secondary font-label-md text-label-md uppercase tracking-widest">Workspace / New Content</span>
+<h2 class="font-headline-xl text-headline-xl text-slate-50">Draft your creative brief</h2>
+<p class="text-on-surface-variant font-body-lg text-body-lg max-w-2xl">Define your core message and platform requirements to let our engine craft high-impact social copy.</p>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+<!-- Main Brief Form -->
+<div class="lg:col-span-8 flex flex-col gap-8">
+<div class="glass-panel rounded-3xl p-8 flex flex-col gap-8">
+<!-- Topic Input -->
+<div class="flex flex-col gap-3">
+<label class="font-label-md text-label-md text-slate-400 uppercase tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="subject">subject</span>
+                            Topic
+                        </label>
+<input class="bg-surface-container-lowest/50 border border-white/10 rounded-xl px-4 py-4 text-body-lg font-body-lg text-slate-50 focus:ring-2 focus:ring-secondary/30 focus:border-secondary outline-none transition-all placeholder:opacity-30" placeholder="e.g. The future of AI in visual design" type="text"/>
+</div>
+<!-- Key Message Input -->
+<div class="flex flex-col gap-3">
+<label class="font-label-md text-label-md text-slate-400 uppercase tracking-wider flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="key">key</span>
+                            Key Message
+                        </label>
+<textarea class="bg-surface-container-lowest/50 border border-white/10 rounded-xl px-4 py-4 text-body-md font-body-md text-slate-50 focus:ring-2 focus:ring-secondary/30 focus:border-secondary outline-none transition-all placeholder:opacity-30 resize-none" placeholder="What is the one thing your audience should remember?" rows="4"></textarea>
+</div>
+</div>
+<!-- Platform Selection (Bento Grid Style) -->
+<div class="grid grid-cols-3 gap-4">
+<button class="glass-panel p-6 rounded-2xl flex flex-col items-center gap-4 hover:bg-white/10 transition-all group active:scale-95">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-slate-400 group-hover:text-secondary transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="share">share</span>
+</div>
+<span class="font-label-md text-label-md text-slate-50">LinkedIn</span>
+</button>
+<button class="glass-panel p-6 rounded-2xl flex flex-col items-center gap-4 hover:bg-white/10 transition-all border-secondary/40 ring-1 ring-secondary/20 active:scale-95">
+<div class="w-12 h-12 rounded-full bg-secondary-container flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-3xl" data-icon="camera">camera</span>
+</div>
+<span class="font-label-md text-label-md text-slate-50">Instagram</span>
+</button>
+<button class="glass-panel p-6 rounded-2xl flex flex-col items-center gap-4 hover:bg-white/10 transition-all group active:scale-95">
+<div class="w-12 h-12 rounded-full bg-surface-container flex items-center justify-center text-slate-400 group-hover:text-secondary transition-colors">
+<span class="material-symbols-outlined text-3xl" data-icon="close">close</span>
+</div>
+<span class="font-label-md text-label-md text-slate-50">X / Twitter</span>
+</button>
+</div>
+</div>
+<!-- Sidebar Controls -->
+<div class="lg:col-span-4 flex flex-col gap-6">
+<!-- Format Toggle Card -->
+<div class="glass-panel rounded-3xl p-6">
+<h3 class="font-label-md text-label-md text-slate-400 uppercase tracking-wider mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="dashboard">dashboard</span>
+                        Format
+                    </h3>
+<div class="flex flex-col gap-3">
+<label class="relative flex items-center p-4 rounded-2xl cursor-pointer hover:bg-white/5 transition-colors border border-transparent has-[:checked]:border-white/20 has-[:checked]:bg-white/10">
+<input checked="" class="hidden" name="format" type="radio"/>
+<div class="flex flex-col">
+<span class="text-slate-50 font-medium">Static Post</span>
+<span class="text-xs text-slate-500">Single image or text update</span>
+</div>
+<span class="material-symbols-outlined ml-auto text-secondary" data-icon="check_circle" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</label>
+<label class="relative flex items-center p-4 rounded-2xl cursor-pointer hover:bg-white/5 transition-colors border border-transparent has-[:checked]:border-white/20 has-[:checked]:bg-white/10">
+<input class="hidden" name="format" type="radio"/>
+<div class="flex flex-col">
+<span class="text-slate-50 font-medium">Carousel</span>
+<span class="text-xs text-slate-500">Multiple slides for deep storytelling</span>
+</div>
+<span class="material-symbols-outlined ml-auto text-slate-700" data-icon="circle">circle</span>
+</label>
+</div>
+</div>
+<!-- Preview Card -->
+<div class="glass-panel rounded-3xl overflow-hidden group relative">
+<div class="absolute inset-0 bg-gradient-to-t from-[#121410] to-transparent opacity-60 z-10"></div>
+<img alt="Abstract Preview" class="w-full h-48 object-cover grayscale opacity-40 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-700" data-alt="abstract flowing 3D shapes with soft pastel gradients and glass-like transparency against a dark background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCa-Ef0-A_lRbdXUm1B32vHrPRv6wOwnerPRDdyNndaM2Fpi4VDgkWCZPLbWG4ewDABENTgn1iVsVGbN7Cc8qWlDmCWo1Cwchn-R-oJ--hXffL_99nGWCRGqrIPeWy5I4JiZEGoQ4wchZkGsuC4vj8f0w4RTJy0riRUxSzwwd7Yw8QJE03oOnihVOWoJHQ6_JkNCNP6cwVc8B4_HwlK5RTQmaj5hjMypG89T2-B0TkzYIcDk-mI-PH6vjPO0mxZuGJroRYAm-gkRSyR"/>
+<div class="p-6 relative z-20">
+<div class="flex items-center gap-2 mb-2">
+<span class="material-symbols-outlined text-tertiary text-sm" data-icon="auto_awesome" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+<span class="text-xs font-label-md text-tertiary">Smart Suggestion</span>
+</div>
+<p class="text-sm text-on-surface-variant italic">"Your topic pairs well with high-contrast minimalist photography for Instagram."</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Action Area -->
+<div class="mt-12 flex justify-center">
+<button class="relative group px-12 py-5 rounded-full bg-gradient-to-r from-secondary to-tertiary text-on-secondary font-headline-md text-headline-md shadow-[0_0_40px_rgba(162,209,178,0.2)] hover:shadow-[0_0_60px_rgba(162,209,178,0.4)] active:scale-95 transition-all duration-300 overflow-hidden">
+<span class="relative z-10 flex items-center gap-3">
+                    Generate Content
+                    <span class="material-symbols-outlined" data-icon="bolt" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</span>
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></div>
+</button>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="dark:bg-[#222F30]/80 backdrop-blur-3xl fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 border-t border-white/10 shadow-[0_-8px_32px_rgba(0,0,0,0.3)] md:hidden">
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-white transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="branding_watermark">branding_watermark</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-medium uppercase tracking-widest mt-1">Setup</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#C9E8CC] drop-shadow-[0_0_12px_rgba(201,232,204,0.4)] active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="edit_note">edit_note</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-medium uppercase tracking-widest mt-1">Brief</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-white transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-medium uppercase tracking-widest mt-1">Preview</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-white transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined" data-icon="download_for_offline">download_for_offline</span>
+<span class="font-['Space_Grotesk'] text-[10px] font-medium uppercase tracking-widest mt-1">Assets</span>
+</a>
+</nav>
+</body></html>

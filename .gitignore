@@ -1,0 +1,20 @@
+# Editor / OS
+.cursor/
+.DS_Store
+Thumbs.db
+
+node_modules/
+.next/
+out/
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+project-data/brand-config/brand.json
+project-data/brand-config/colors.json
+project-data/brand-config/logo.png
+project-data/briefs/*.json
+project-data/generated/*
+!project-data/generated/.gitkeep
+*.zip

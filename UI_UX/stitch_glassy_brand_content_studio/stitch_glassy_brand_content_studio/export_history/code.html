@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Studio Lite - Export &amp; History</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        body {
+            background-color: #121410;
+            color: #e2e3dc;
+        }
+        .glass-panel {
+            background: rgba(34, 47, 48, 0.4);
+            backdrop-filter: blur(24px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .glass-border-gradient {
+            border: 1px solid transparent;
+            background-image: linear-gradient(#121410, #121410), radial-gradient(circle at top left, rgba(255,255,255,0.2), rgba(255,255,255,0));
+            background-origin: border-box;
+            background-clip: padding-box, border-box;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .specular-highlight:hover {
+            border-color: rgba(255, 255, 255, 0.3);
+            background-color: rgba(255, 255, 255, 0.05);
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-surface-variant": "#c2c7c7",
+                      "secondary": "#a2d1b2",
+                      "surface-container-low": "#1a1c18",
+                      "tertiary": "#b0ceb3",
+                      "secondary-fixed-dim": "#a2d1b2",
+                      "primary-container": "#222f30",
+                      "error-container": "#93000a",
+                      "surface-tint": "#bbc9ca",
+                      "on-primary-fixed-variant": "#3c494a",
+                      "tertiary-container": "#18321f",
+                      "on-secondary-container": "#91c0a1",
+                      "on-secondary-fixed": "#002111",
+                      "on-primary-container": "#899798",
+                      "primary-fixed": "#d7e5e6",
+                      "tertiary-fixed-dim": "#b0ceb3",
+                      "on-surface": "#e2e3dc",
+                      "on-secondary": "#093822",
+                      "on-secondary-fixed-variant": "#244f37",
+                      "on-error-container": "#ffdad6",
+                      "surface-bright": "#373a35",
+                      "on-tertiary-container": "#7e9b82",
+                      "surface": "#121410",
+                      "background": "#121410",
+                      "inverse-on-surface": "#2f312d",
+                      "surface-container-lowest": "#0c0f0b",
+                      "inverse-primary": "#536162",
+                      "surface-dim": "#121410",
+                      "on-error": "#690005",
+                      "inverse-surface": "#e2e3dc",
+                      "primary-fixed-dim": "#bbc9ca",
+                      "on-primary": "#263334",
+                      "surface-container-high": "#282b26",
+                      "on-background": "#e2e3dc",
+                      "outline-variant": "#424848",
+                      "primary": "#bbc9ca",
+                      "secondary-container": "#244f37",
+                      "surface-container": "#1e201c",
+                      "surface-container-highest": "#333531",
+                      "error": "#ffb4ab",
+                      "outline": "#8c9292",
+                      "on-tertiary": "#1c3623",
+                      "on-tertiary-fixed": "#06200f",
+                      "on-primary-fixed": "#111e1f",
+                      "tertiary-fixed": "#cbeace",
+                      "surface-variant": "#333531",
+                      "on-tertiary-fixed-variant": "#324d38",
+                      "secondary-fixed": "#beeecd"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "24px",
+                      "sm": "12px",
+                      "xs": "4px",
+                      "base": "8px",
+                      "xl": "80px",
+                      "gutter": "24px",
+                      "margin": "32px",
+                      "lg": "48px"
+              },
+              "fontFamily": {
+                      "label-md": ["Manrope"],
+                      "body-md": ["Manrope"],
+                      "body-lg": ["Manrope"],
+                      "headline-md": ["Space Grotesk"],
+                      "headline-lg": ["Space Grotesk"],
+                      "headline-xl": ["Space Grotesk"],
+                      "body-sm": ["Manrope"]
+              },
+              "fontSize": {
+                      "label-md": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                      "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                      "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                      "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="font-body-md text-on-background selection:bg-tertiary/30">
+<!-- TopAppBar -->
+<header class="dark:bg-[#222F30]/60 backdrop-blur-2xl text-slate-50 font-['Space_Grotesk'] tracking-tight docked full-width top-0 border-b border-white/20 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] flex items-center justify-between px-6 py-4 w-full z-50 fixed">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary" data-icon="blur_on">blur_on</span>
+<h1 class="text-xl font-bold tracking-tighter text-slate-50">Studio Lite</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 text-sm font-medium">
+<a class="text-slate-400 hover:text-white transition-all duration-300" href="#">Setup</a>
+<a class="text-slate-400 hover:text-white transition-all duration-300" href="#">Brief</a>
+<a class="text-slate-400 hover:text-white transition-all duration-300" href="#">Preview</a>
+<a class="text-[#C9E8CC] transition-all duration-300" href="#">Assets</a>
+</nav>
+<div class="h-8 w-8 rounded-full bg-primary-container border border-white/10 flex items-center justify-center overflow-hidden">
+<img alt="User Profile" data-alt="close-up portrait of a professional creative technologist with soft ambient studio lighting and futuristic aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzfgrmylJ6hxdK83rjqurMKLFuCV6zVMTPtpulBIDRsdvwN3CDU7cpRcEhUt_nLaIzRZd3eEaOEKPuRnx7HEXKT0ioyZRud7GUcVWMDBLsvvF77c4FpwKRqFRQgOoJmqV1gNEMsbfaLahFo3sTajOEa6rnD2Xdcl6esxDbObi9sEr08dK4shnklmWYzDrv6w8Ov1XJ5OMr4CnT8bVEdaw4oYYvI8Tv6aCm-fs4b4y65auCQ8AqWe6BDwJiW4_ljjhIul4KaG8syC9w"/>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-40 px-6 max-w-6xl mx-auto">
+<!-- Hero Export Section -->
+<section class="mb-lg">
+<div class="glass-panel p-lg rounded-xl flex flex-col md:flex-row items-center justify-between gap-md relative overflow-hidden">
+<!-- Decorative glow -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-tertiary/10 rounded-full blur-[80px]"></div>
+<div class="relative z-10">
+<span class="font-label-md text-label-md text-tertiary mb-xs block">CURRENT BATCH: B2-409</span>
+<h2 class="font-headline-lg text-headline-lg mb-xs">Export Final Assets</h2>
+<p class="text-on-surface-variant max-w-md">Your campaign brief and visual identity assets are ready for deployment. High-resolution exports optimized for all channels.</p>
+</div>
+<div class="relative z-10 flex flex-col sm:flex-row gap-sm w-full md:w-auto">
+<button class="bg-gradient-to-br from-secondary to-tertiary text-on-tertiary font-bold px-lg py-sm rounded-lg flex items-center justify-center gap-base active:scale-95 transition-all shadow-[0_0_24px_rgba(201,232,204,0.3)]">
+<span class="material-symbols-outlined" data-icon="download_for_offline">download_for_offline</span>
+<span>Download All Assets</span>
+</button>
+</div>
+</div>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter items-start">
+<!-- Recent Generation Files -->
+<div class="lg:col-span-2 space-y-md">
+<h3 class="font-headline-md text-headline-md flex items-center gap-sm px-base">
+<span class="material-symbols-outlined text-secondary" data-icon="folder_zip">folder_zip</span>
+                    Current Package Files
+                </h3>
+<div class="space-y-sm">
+<!-- File Item -->
+<div class="glass-panel specular-highlight p-md rounded-lg flex items-center justify-between transition-all group">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-highest border border-white/5 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="description">description</span>
+</div>
+<div>
+<h4 class="font-medium text-slate-100">Campaign_Brief_V2.txt</h4>
+<p class="text-xs text-on-surface-variant">TEXT • 12 KB • Generated 2m ago</p>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white/10 text-on-surface-variant hover:text-white transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</div>
+<!-- File Item -->
+<div class="glass-panel specular-highlight p-md rounded-lg flex items-center justify-between transition-all group">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-highest border border-white/5 flex items-center justify-center overflow-hidden">
+<img alt="Asset Preview" class="w-full h-full object-cover opacity-60" data-alt="minimalist abstract digital art with soft green and charcoal gradients and geometric glass shapes" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBcumVRJS9-1InXgiEgHhzMmwc_JKu9JnkZWYoGokajgX7DSW9SzyzkrmiAA6Vh2wwrMKJSXF8SEYcUSVz0E8zLDJuQ0vuvwFdYOZhYAQLBE6xBLapDIGIcYn9_fIbSgS6BFdjgTr8hS8WqHcWH41mU8C_wzDpiloxvioMKIkiMcEHUUC_z_zRUPJ7p5X-Aol5PxusiGRQSA_mFrmBj4HhKV5dYNKa3n7_Zet2S_54RFvDI-C44uaJfdSD5PxCruiVfxoI1D1pp5VGi"/>
+</div>
+<div>
+<h4 class="font-medium text-slate-100">Social_Hero_Image.png</h4>
+<p class="text-xs text-on-surface-variant">PNG • 4.8 MB • Generated 2m ago</p>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white/10 text-on-surface-variant hover:text-white transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</div>
+<!-- File Item -->
+<div class="glass-panel specular-highlight p-md rounded-lg flex items-center justify-between transition-all group">
+<div class="flex items-center gap-md">
+<div class="w-12 h-12 rounded-lg bg-surface-container-highest border border-white/5 flex items-center justify-center">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="inventory_2">inventory_2</span>
+</div>
+<div>
+<h4 class="font-medium text-slate-100">Brand_Assets_Pack.zip</h4>
+<p class="text-xs text-on-surface-variant">ZIP • 24.5 MB • Generated 5m ago</p>
+</div>
+</div>
+<button class="w-10 h-10 rounded-full border border-white/10 flex items-center justify-center hover:bg-white/10 text-on-surface-variant hover:text-white transition-all active:scale-90">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+</button>
+</div>
+</div>
+</div>
+<!-- History Sidebar -->
+<aside class="space-y-md">
+<h3 class="font-headline-md text-headline-md px-base">History</h3>
+<div class="space-y-sm">
+<!-- History Card -->
+<div class="glass-panel p-md rounded-lg border-l-2 border-l-secondary/40">
+<div class="flex justify-between items-start mb-base">
+<span class="text-xs font-bold text-secondary uppercase tracking-widest">Completed</span>
+<span class="text-[10px] text-on-surface-variant">OCT 24, 14:20</span>
+</div>
+<h5 class="font-bold text-slate-100 mb-xs">Summer Launch 2024</h5>
+<p class="text-xs text-on-surface-variant mb-md">12 assets generated • 34MB</p>
+<button class="text-xs font-bold flex items-center gap-xs text-tertiary hover:underline transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="history">history</span>
+                            RESTORE PROJECT
+                        </button>
+</div>
+<!-- History Card -->
+<div class="glass-panel p-md rounded-lg opacity-80">
+<div class="flex justify-between items-start mb-base">
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Archived</span>
+<span class="text-[10px] text-on-surface-variant">OCT 20, 09:15</span>
+</div>
+<h5 class="font-bold text-slate-100 mb-xs">Internal Workshop</h5>
+<p class="text-xs text-on-surface-variant mb-md">4 assets generated • 12MB</p>
+<button class="text-xs font-bold flex items-center gap-xs text-on-surface-variant hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="unarchive">unarchive</span>
+                            UNARCHIVE
+                        </button>
+</div>
+<!-- History Card -->
+<div class="glass-panel p-md rounded-lg opacity-60">
+<div class="flex justify-between items-start mb-base">
+<span class="text-xs font-bold text-on-surface-variant uppercase tracking-widest">Draft</span>
+<span class="text-[10px] text-on-surface-variant">OCT 18, 16:45</span>
+</div>
+<h5 class="font-bold text-slate-100 mb-xs">Logo Iterations B1</h5>
+<p class="text-xs text-on-surface-variant mb-md">No assets exported</p>
+<button class="text-xs font-bold flex items-center gap-xs text-on-surface-variant hover:text-white transition-all">
+<span class="material-symbols-outlined text-sm" data-icon="edit">edit</span>
+                            CONTINUE
+                        </button>
+</div>
+</div>
+</aside>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="dark:bg-[#222F30]/80 backdrop-blur-3xl text-slate-50 font-['Space_Grotesk'] text-[10px] font-medium uppercase tracking-widest fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 border-t border-white/10 shadow-[0_-8px_32px_rgba(0,0,0,0.3)] md:hidden">
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-white transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="branding_watermark">branding_watermark</span>
+<span>Setup</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-white transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="edit_note">edit_note</span>
+<span>Brief</span>
+</a>
+<a class="flex flex-col items-center justify-center text-slate-500 opacity-60 hover:text-white transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span>Preview</span>
+</a>
+<a class="flex flex-col items-center justify-center text-[#C9E8CC] drop-shadow-[0_0_12px_rgba(201,232,204,0.4)] transition-colors active:scale-90 duration-150" href="#">
+<span class="material-symbols-outlined text-xl mb-1" data-icon="download_for_offline">download_for_offline</span>
+<span>Assets</span>
+</a>
+</nav>
+<!-- FAB (Suppressed based on context rules - not appropriate for Export/Details screen) -->
+</body></html>

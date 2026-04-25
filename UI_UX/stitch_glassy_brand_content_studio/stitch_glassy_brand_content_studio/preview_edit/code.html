@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+                  "on-surface-variant": "#c2c7c7",
+                  "secondary": "#a2d1b2",
+                  "surface-container-low": "#1a1c18",
+                  "tertiary": "#b0ceb3",
+                  "secondary-fixed-dim": "#a2d1b2",
+                  "primary-container": "#222f30",
+                  "error-container": "#93000a",
+                  "surface-tint": "#bbc9ca",
+                  "on-primary-fixed-variant": "#3c494a",
+                  "tertiary-container": "#18321f",
+                  "on-secondary-container": "#91c0a1",
+                  "on-secondary-fixed": "#002111",
+                  "on-primary-container": "#899798",
+                  "primary-fixed": "#d7e5e6",
+                  "tertiary-fixed-dim": "#b0ceb3",
+                  "on-surface": "#e2e3dc",
+                  "on-secondary": "#093822",
+                  "on-secondary-fixed-variant": "#244f37",
+                  "on-error-container": "#ffdad6",
+                  "surface-bright": "#373a35",
+                  "on-tertiary-container": "#7e9b82",
+                  "surface": "#121410",
+                  "background": "#121410",
+                  "inverse-on-surface": "#2f312d",
+                  "surface-container-lowest": "#0c0f0b",
+                  "inverse-primary": "#536162",
+                  "surface-dim": "#121410",
+                  "on-error": "#690005",
+                  "inverse-surface": "#e2e3dc",
+                  "primary-fixed-dim": "#bbc9ca",
+                  "on-primary": "#263334",
+                  "surface-container-high": "#282b26",
+                  "on-background": "#e2e3dc",
+                  "outline-variant": "#424848",
+                  "primary": "#bbc9ca",
+                  "secondary-container": "#244f37",
+                  "surface-container": "#1e201c",
+                  "surface-container-highest": "#333531",
+                  "error": "#ffb4ab",
+                  "outline": "#8c9292",
+                  "on-tertiary": "#1c3623",
+                  "on-tertiary-fixed": "#06200f",
+                  "on-primary-fixed": "#111e1f",
+                  "tertiary-fixed": "#cbeace",
+                  "surface-variant": "#333531",
+                  "on-tertiary-fixed-variant": "#324d38",
+                  "secondary-fixed": "#beeecd"
+          },
+          "borderRadius": {
+                  "DEFAULT": "0.25rem",
+                  "lg": "0.5rem",
+                  "xl": "0.75rem",
+                  "full": "9999px"
+          },
+          "spacing": {
+                  "md": "24px",
+                  "sm": "12px",
+                  "xs": "4px",
+                  "base": "8px",
+                  "xl": "80px",
+                  "gutter": "24px",
+                  "margin": "32px",
+                  "lg": "48px"
+          },
+          "fontFamily": {
+                  "label-md": ["Manrope"],
+                  "body-md": ["Manrope"],
+                  "body-lg": ["Manrope"],
+                  "headline-md": ["Space Grotesk"],
+                  "headline-lg": ["Space Grotesk"],
+                  "headline-xl": ["Space Grotesk"],
+                  "body-sm": ["Manrope"]
+          },
+          "fontSize": {
+                  "label-md": ["12px", {"lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                  "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                  "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                  "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                  "headline-lg": ["32px", {"lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600"}],
+                  "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                  "body-sm": ["14px", {"lineHeight": "1.5", "fontWeight": "400"}]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.03);
+      backdrop-filter: blur(24px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    .glass-border-gradient {
+      border-image: linear-gradient(to bottom right, rgba(255,255,255,0.2), rgba(255,255,255,0.05)) 1;
+    }
+    .specular-hover:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.2);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+  </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body-md min-h-screen selection:bg-tertiary/30">
+<!-- TopAppBar -->
+<header class="dark:bg-[#222F30]/60 backdrop-blur-2xl text-slate-50 font-['Space_Grotesk'] tracking-tight docked full-width top-0 border-b border-white/20 shadow-[inset_0_1px_0_0_rgba(255,255,255,0.1)] flex items-center justify-between px-6 py-4 w-full z-50 sticky">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-tertiary" data-icon="blur_on">blur_on</span>
+<h1 class="text-xl font-bold tracking-tighter text-slate-50">Studio Lite</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 text-sm font-medium">
+<span class="text-slate-400 hover:text-white transition-all cursor-pointer">Setup</span>
+<span class="text-slate-400 hover:text-white transition-all cursor-pointer">Brief</span>
+<span class="text-[#C9E8CC] drop-shadow-[0_0_8px_rgba(201,232,204,0.3)] cursor-pointer">Preview</span>
+<span class="text-slate-400 hover:text-white transition-all cursor-pointer">Assets</span>
+</nav>
+<div class="w-10 h-10 rounded-full border border-white/20 overflow-hidden active:scale-95 duration-200 cursor-pointer">
+<img alt="User Profile" data-alt="Close-up professional portrait of a tech professional in soft cinematic lighting with a neutral blurred background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2SU512MDYAOHioJijdLLAHxzz6muqPySKdhaOjAHo8Ey8ZLsxIemvzbyVn4lehHGDBZePnJwBy4N2lk0XoQl4k3deOqydfSxe_GDCdzV6-OKL1uLn9aAbRr7u7qwDYOOLA2EgZkwAy4o9qnrn-R1JHFdU-q-wMyyBsC4WJvmOTPVQyi2OkOQULu3YHssYTy0gm4y2oPxPDfF0RW2dMyE0KgDe78GvQYItH5NuC4dGbmWJG0wcLZ5W3cTC5C7qKUOyu_uGzdfL7g7B"/>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-12 pb-32">
+<!-- Hero Intro -->
+<section class="mb-12">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-panel border-white/10 mb-4">
+<span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span>
+<span class="font-label-md text-label-md text-tertiary">GENERATED PREVIEW</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg mb-2">Refine Your Vision</h2>
+<p class="text-on-surface-variant max-w-2xl font-body-md text-body-md">Your branded social content is ready. Review the copy and visuals before exporting to your social channels.</p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+<!-- Body Copy Section (Glass Card) -->
+<div class="lg:col-span-5 space-y-6">
+<div class="glass-panel p-8 rounded-xl shadow-2xl relative overflow-hidden group">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline-md text-headline-md flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="edit_note">edit_note</span>
+              Body Copy
+            </h3>
+<button class="flex items-center gap-2 px-4 py-2 rounded-lg bg-tertiary/10 text-tertiary border border-tertiary/20 font-label-md text-label-md specular-hover transition-all active:scale-95">
+<span class="material-symbols-outlined text-[18px]" data-icon="content_copy">content_copy</span>
+              Copy to Clipboard
+            </button>
+</div>
+<div class="bg-surface-container-lowest/50 p-6 rounded-lg border border-white/5 font-body-md text-body-md leading-relaxed text-on-surface/90">
+<p class="mb-4">Revolutionize your workflow with <span class="text-secondary font-bold">Quanticle</span>. 🚀</p>
+<p class="mb-4">We've spent the last decade perfecting the intersection of precision engineering and fluid digital experiences. Our latest update brings AI-assisted design tokens directly into your Studio Lite environment.</p>
+<p class="mb-6">Stop managing assets and start crafting narratives. The future is translucent, structured, and entirely yours.</p>
+<p class="text-secondary-fixed-dim">#DesignFuture #QuanticleStudio #DigitalEther #Innovation</p>
+</div>
+<div class="mt-6 flex gap-4">
+<div class="flex-1 p-4 rounded-lg bg-white/5 border border-white/10 flex flex-col items-center">
+<span class="text-white/40 font-label-md text-label-md mb-1 uppercase">Readability</span>
+<span class="text-tertiary font-headline-md">High</span>
+</div>
+<div class="flex-1 p-4 rounded-lg bg-white/5 border border-white/10 flex flex-col items-center">
+<span class="text-white/40 font-label-md text-label-md mb-1 uppercase">Sentiment</span>
+<span class="text-tertiary font-headline-md">Inspiring</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Branded Creative Carousel Section -->
+<div class="lg:col-span-7 space-y-6">
+<div class="glass-panel p-8 rounded-xl shadow-2xl overflow-hidden relative">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline-md text-headline-md flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+              Branded Creative
+            </h3>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full glass-panel flex items-center justify-center specular-hover text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="chevron_left">chevron_left</span>
+</button>
+<button class="w-10 h-10 rounded-full glass-panel flex items-center justify-center specular-hover text-on-surface-variant">
+<span class="material-symbols-outlined" data-icon="chevron_right">chevron_right</span>
+</button>
+</div>
+</div>
+<!-- Carousel Container -->
+<div class="flex gap-6 overflow-x-auto no-scrollbar snap-x snap-mandatory">
+<!-- Slide 1 -->
+<div class="min-w-full md:min-w-[480px] snap-center aspect-square relative rounded-2xl overflow-hidden border border-white/20 group">
+<img alt="Branded Creative 1" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Abstract digital landscape with glowing emerald and slate geometric shapes floating in a dark, atmospheric void with soft bokeh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvu1BHnxGtTv6BybMlC11ME8yogpgT2ZAWsLhAbg3ZH0t7sVUGMEdPjs2LVkwtUSrjgxSY7AKqi-brDKs2gGSAdbuXtxsK-tcBEczDnSnPFjgJVWMCbhhs4Iv13bCXgSUGhwlAQsnw0hB1C85L79_iW-w35FbPZN3pwH9-V1hV8j4eEQXR433IDkNTVslEPCj77Jl4aGlNh10PgK6YRoul9D32wvf3LaDgs0LByOSCPdP5yxWKSAjsXHz0tvtf0l9KAVTW7C5NUTn2"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<!-- Branding Overlay -->
+<div class="absolute top-6 left-6 flex items-center gap-2 glass-panel px-4 py-2 rounded-lg border-white/20">
+<span class="material-symbols-outlined text-tertiary text-xl" data-icon="token">token</span>
+<span class="font-['Space_Grotesk'] font-bold text-sm tracking-widest uppercase">Quanticle</span>
+</div>
+<div class="absolute bottom-10 left-10 right-10">
+<h4 class="font-headline-lg text-headline-lg text-white mb-2 leading-tight">PRECISION MEETS<br/>POETRY.</h4>
+<div class="h-1 w-24 bg-tertiary rounded-full shadow-[0_0_15px_rgba(201,232,204,0.6)]"></div>
+</div>
+</div>
+<!-- Slide 2 -->
+<div class="min-w-full md:min-w-[480px] snap-center aspect-square relative rounded-2xl overflow-hidden border border-white/20 group">
+<img alt="Branded Creative 2" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 opacity-80" data-alt="Futuristic server room interface with glass panels reflecting neon green data streams and glowing technological artifacts" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDPweL4JUSeyTcbFpw7gYXRUrpOPBDGRo-pkKVaFI1ugEOAmyhflTL0EPTFYJxQEVj0iGzBanY5YqcwKRMumsNuFMHXQ-MniY5t_2kL1jcBIyahrRqTsPETGIwiDJTblj3QbW3klZwwGPHAi_v08WEwhptX8xyfjs93rU1gj17dRnYkljUFM5qO19RcHGw2XhhmmfWYckgA90Y-27W-Wrnapg5QPrt4m0iaYIrWMnikmSDcz4AhItyWc5SJZ6sUQ68O6hsEAtNNlFPy"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent"></div>
+<!-- Branding Overlay -->
+<div class="absolute top-6 left-6 flex items-center gap-2 glass-panel px-4 py-2 rounded-lg border-white/20">
+<span class="material-symbols-outlined text-tertiary text-xl" data-icon="token">token</span>
+<span class="font-['Space_Grotesk'] font-bold text-sm tracking-widest uppercase">Quanticle</span>
+</div>
+<div class="absolute bottom-10 left-10 right-10">
+<h4 class="font-headline-lg text-headline-lg text-white mb-2 leading-tight">ENGINEERED<br/>EMPATHY.</h4>
+<div class="h-1 w-24 bg-tertiary rounded-full shadow-[0_0_15px_rgba(201,232,204,0.6)]"></div>
+</div>
+</div>
+</div>
+<div class="mt-6 flex justify-center gap-2">
+<span class="w-8 h-1.5 bg-tertiary rounded-full"></span>
+<span class="w-1.5 h-1.5 bg-white/20 rounded-full"></span>
+<span class="w-1.5 h-1.5 bg-white/20 rounded-full"></span>
+</div>
+</div>
+<!-- Action Panel -->
+<div class="flex gap-4">
+<button class="flex-1 py-4 rounded-xl glass-panel border-white/10 font-headline-md text-headline-md text-on-surface-variant flex items-center justify-center gap-3 specular-hover transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined" data-icon="refresh">refresh</span>
+            Regenerate
+          </button>
+<button class="flex-1 py-4 rounded-xl bg-gradient-to-br from-tertiary to-secondary text-on-tertiary font-headline-md text-headline-md flex items-center justify-center gap-3 shadow-[0_8px_32px_rgba(162,209,178,0.2)] hover:shadow-[0_12px_40px_rgba(162,209,178,0.3)] transition-all active:scale-[0.98]">
+<span class="material-symbols-outlined" data-icon="download">download</span>
+            Export All
+          </button>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="dark:bg-[#222F30]/80 backdrop-blur-3xl text-slate-50 font-['Space_Grotesk'] text-[10px] font-medium uppercase tracking-widest fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 py-3 border-t border-white/10 shadow-[0_-8px_32px_rgba(0,0,0,0.3)] md:hidden">
+<div class="flex flex-col items-center justify-center text-slate-500 opacity-60 active:scale-90 duration-150 transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="branding_watermark">branding_watermark</span>
+<span>Setup</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 opacity-60 active:scale-90 duration-150 transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="edit_note">edit_note</span>
+<span>Brief</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#C9E8CC] drop-shadow-[0_0_12px_rgba(201,232,204,0.4)] active:scale-90 duration-150 transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="auto_awesome_motion">auto_awesome_motion</span>
+<span>Preview</span>
+</div>
+<div class="flex flex-col items-center justify-center text-slate-500 opacity-60 active:scale-90 duration-150 transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="download_for_offline">download_for_offline</span>
+<span>Assets</span>
+</div>
+</nav>
+</body></html>

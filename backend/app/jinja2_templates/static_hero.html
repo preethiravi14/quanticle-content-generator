@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      width: {{ width }}px; height: {{ height }}px;
+      font-family: {{ font|e }};
+      background: linear-gradient(145deg, {{ primary }} 0%, #0b1220 60%);
+      color: #f8fafc;
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 48px 56px;
+    }
+    .kicker { font-size: 14px; letter-spacing: 0.2em; text-transform: uppercase; color: #94a3b8; }
+    h1 { font-size: 42px; line-height: 1.15; font-weight: 700; margin-top: 16px; max-width: 90%; }
+    .footer {
+      display: flex; align-items: center; justify-content: space-between;
+      border-top: 1px solid rgba(255,255,255,0.12); padding-top: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 600; color: #e2e8f0; }
+    .brand img { max-height: 40px; max-width: 160px; object-fit: contain; }
+  </style>
+</head>
+<body>
+  <div>
+    <div class="kicker">{{ kicker|e }}</div>
+    <h1>{{ headline|e }}</h1>
+  </div>
+  <div class="footer">
+    <div class="brand">
+      {% if logo %}
+      <img src="{{ logo }}" alt="" />
+      {% endif %}
+      <span>{{ brand_name|e }}</span>
+    </div>
+    <div style="color:{{ secondary|e }}; font-weight:600;">·</div>
+  </div>
+</body>
+</html>
